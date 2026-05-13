@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>网谋SEO｜企业网站SEO优化服务</title>
+    <meta name="description" content="网谋SEO由昆山开发区网谋信息咨询服务部运营，成立于2022年8月15日，专注企业网站SEO优化服务，提供网站SEO诊断、关键词布局、页面内容优化、技术SEO建议和持续优化支持。">
+    <meta name="keywords" content="网谋SEO,SEO优化,网站SEO优化,企业SEO服务,网站关键词优化,搜索引擎优化,SEO诊断,页面内容优化,技术SEO,独立站SEO">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://seo.wmou.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="网谋SEO｜企业网站SEO优化服务">
+    <meta property="og:description" content="网谋SEO专注企业网站SEO优化服务，提供网站SEO诊断、关键词布局、页面内容优化、技术SEO建议和持续优化支持。">
+    <meta property="og:url" content="https://seo.wmou.com/">
+    <meta property="og:site_name" content="网谋SEO">
+
+    <style>
+        :root {
+            --primary: #155eef;
+            --primary-dark: #0f3fa8;
+            --secondary: #0f172a;
+            --text: #334155;
+            --muted: #64748b;
+            --light: #f8fafc;
+            --line: #e2e8f0;
+            --card: #ffffff;
+            --soft-blue: #eef4ff;
+            --radius: 18px;
+            --shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+            color: var(--text);
+            background: #ffffff;
+            line-height: 1.75;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: min(1180px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .header-inner {
+            height: 74px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            color: var(--secondary);
+            font-size: 22px;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-mark {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--primary), #38bdf8);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 17px;
+            font-weight: 800;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            font-size: 15px;
+            color: #475569;
+        }
+
+        .nav a:hover {
+            color: var(--primary);
+        }
+
+        .nav-cta {
+            padding: 10px 18px;
+            border-radius: 999px;
+            background: var(--primary);
+            color: #fff !important;
+            font-weight: 600;
+        }
+
+        .menu-toggle {
+            display: none;
+            width: 42px;
+            height: 42px;
+            border: 1px solid var(--line);
+            background: #fff;
+            border-radius: 12px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 92px 0 80px;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(21, 94, 239, 0.13), transparent 28%),
+                radial-gradient(circle at 85% 10%, rgba(14, 165, 233, 0.12), transparent 30%),
+                linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.08fr 0.92fr;
+            gap: 54px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 14px;
+            border-radius: 999px;
+            color: var(--primary-dark);
+            background: var(--soft-blue);
+            border: 1px solid #dbeafe;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(34px, 5vw, 58px);
+            line-height: 1.18;
+            letter-spacing: -1.8px;
+            color: var(--secondary);
+        }
+
+        .hero-text {
+            margin-top: 24px;
+            font-size: 18px;
+            color: #475569;
+            max-width: 700px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 34px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-height: 48px;
+            padding: 12px 22px;
+            border-radius: 999px;
+            font-weight: 700;
+            border: 1px solid transparent;
+            transition: 0.2s ease;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 12px 26px rgba(21, 94, 239, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: #fff;
+            color: var(--secondary);
+            border-color: var(--line);
+        }
+
+        .btn-secondary:hover {
+            border-color: #bfdbfe;
+            color: var(--primary);
+        }
+
+        .hero-card {
+            background: rgba(255,255,255,0.9);
+            border: 1px solid var(--line);
+            border-radius: 26px;
+            padding: 28px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-card h2 {
+            margin: 0 0 18px;
+            color: var(--secondary);
+            font-size: 24px;
+        }
+
+        .check-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            gap: 14px;
+        }
+
+        .check-list li {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            color: #475569;
+        }
+
+        .check-list li::before {
+            content: "✓";
+            flex: 0 0 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #dcfce7;
+            color: #15803d;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 14px;
+            margin-top: 2px;
+        }
+
+        .section {
+            padding: 82px 0;
+        }
+
+        .section-light {
+            background: var(--light);
+        }
+
+        .section-title {
+            max-width: 760px;
+            margin-bottom: 42px;
+        }
+
+        .section-title.center {
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+
+        .section-title span {
+            display: inline-block;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .section-title h2 {
+            margin: 0;
+            font-size: clamp(28px, 3.4vw, 42px);
+            line-height: 1.28;
+            color: var(--secondary);
+            letter-spacing: -0.8px;
+        }
+
+        .section-title p {
+            margin: 16px 0 0;
+            color: var(--muted);
+            font-size: 17px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 26px;
+            box-shadow: 0 10px 32px rgba(15, 23, 42, 0.04);
+        }
+
+        .card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            background: var(--soft-blue);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            margin: 0 0 10px;
+            color: var(--secondary);
+            font-size: 21px;
+            line-height: 1.35;
+        }
+
+        .card p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .split {
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .panel {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: var(--shadow);
+        }
+
+        .panel h3 {
+            margin-top: 0;
+            color: var(--secondary);
+            font-size: 26px;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            padding: 8px 13px;
+            border-radius: 999px;
+            background: #f1f5f9;
+            color: #334155;
+            font-size: 14px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .steps {
+            display: grid;
+            gap: 18px;
+        }
+
+        .step {
+            display: grid;
+            grid-template-columns: 46px 1fr;
+            gap: 16px;
+            align-items: start;
+        }
+
+        .step-num {
+            width: 46px;
+            height: 46px;
+            border-radius: 16px;
+            background: var(--primary);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+        }
+
+        .step h3 {
+            margin: 0 0 6px;
+            color: var(--secondary);
+            font-size: 20px;
+        }
+
+        .step p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .feature {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 26px;
+        }
+
+        .feature h3 {
+            margin: 0 0 10px;
+            color: var(--secondary);
+        }
+
+        .feature p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .entity-box {
+            background: linear-gradient(135deg, #0f172a, #1d4ed8);
+            color: #fff;
+            border-radius: 28px;
+            padding: 42px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .entity-box h2 {
+            margin: 0 0 14px;
+            font-size: clamp(28px, 3.4vw, 40px);
+            line-height: 1.3;
+        }
+
+        .entity-box p {
+            margin: 0;
+            color: rgba(255,255,255,0.84);
+        }
+
+        .entity-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            gap: 12px;
+        }
+
+        .entity-list li {
+            padding: 14px 16px;
+            border-radius: 14px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.16);
+        }
+
+        .faq {
+            display: grid;
+            gap: 14px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        details {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 18px 22px;
+        }
+
+        summary {
+            cursor: pointer;
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        details p {
+            margin: 14px 0 0;
+            color: var(--muted);
+        }
+
+        .cta {
+            background:
+                radial-gradient(circle at 20% 20%, rgba(255,255,255,0.18), transparent 28%),
+                linear-gradient(135deg, var(--primary), #0f172a);
+            color: #fff;
+            border-radius: 30px;
+            padding: 52px;
+            text-align: center;
+        }
+
+        .cta h2 {
+            margin: 0;
+            font-size: clamp(28px, 4vw, 42px);
+            line-height: 1.3;
+        }
+
+        .cta p {
+            color: rgba(255,255,255,0.84);
+            margin: 18px auto 28px;
+            max-width: 760px;
+            font-size: 17px;
+        }
+
+        .cta .btn-secondary {
+            background: #fff;
+            color: var(--secondary);
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px 28px;
+            margin: 0 auto 28px;
+            color: rgba(255,255,255,0.92);
+        }
+
+        .contact-info p {
+            margin: 0;
+        }
+
+        .contact-info a {
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .site-footer {
+            padding: 38px 0;
+            border-top: 1px solid var(--line);
+            background: #fff;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 960px) {
+            .hero-grid,
+            .split,
+            .entity-box {
+                grid-template-columns: 1fr;
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .nav {
+                display: none;
+                position: absolute;
+                left: 20px;
+                right: 20px;
+                top: 74px;
+                padding: 18px;
+                background: #fff;
+                border: 1px solid var(--line);
+                border-radius: 18px;
+                box-shadow: var(--shadow);
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                width: min(100% - 28px, 1180px);
+            }
+
+            .hero {
+                padding: 64px 0 56px;
+            }
+
+            .section {
+                padding: 58px 0;
+            }
+
+            .cards,
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-card,
+            .panel,
+            .cta,
+            .entity-box {
+                padding: 24px;
+            }
+
+            .header-inner {
+                height: 68px;
+            }
+
+            h1 {
+                letter-spacing: -1px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://seo.wmou.com/#organization",
+                "name": "网谋SEO",
+                "alternateName": "昆山开发区网谋信息咨询服务部",
+                "url": "https://seo.wmou.com/",
+                "foundingDate": "2022-08-15",
+                "telephone": "0512-57828333",
+                "email": "kefu@wangmou.com",
+                "description": "网谋SEO由昆山开发区网谋信息咨询服务部运营，专注企业网站SEO优化服务，提供网站SEO诊断、关键词布局、页面内容优化、技术SEO建议和持续优化支持。",
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "China"
+                },
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "telephone": "0512-57828333",
+                    "email": "kefu@wangmou.com",
+                    "contactType": "customer service",
+                    "areaServed": "CN",
+                    "availableLanguage": ["zh-CN"]
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://seo.wmou.com/#website",
+                "url": "https://seo.wmou.com/",
+                "name": "网谋SEO",
+                "publisher": {
+                    "@id": "https://seo.wmou.com/#organization"
+                }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://seo.wmou.com/#webpage",
+                "url": "https://seo.wmou.com/",
+                "name": "网谋SEO｜企业网站SEO优化服务",
+                "description": "网谋SEO由昆山开发区网谋信息咨询服务部运营，成立于2022年8月15日，专注企业网站SEO优化服务，提供网站SEO诊断、关键词布局、页面内容优化、技术SEO建议和持续优化支持。",
+                "isPartOf": {
+                    "@id": "https://seo.wmou.com/#website"
+                },
+                "about": {
+                    "@id": "https://seo.wmou.com/#organization"
+                }
+            },
+            {
+                "@type": "Service",
+                "@id": "https://seo.wmou.com/#service",
+                "name": "企业网站SEO优化服务",
+                "serviceType": "SEO优化服务",
+                "provider": {
+                    "@id": "https://seo.wmou.com/#organization"
+                },
+                "description": "面向企业官网、B2B网站、产品型网站、服务型网站和独立站，提供SEO诊断、关键词布局、页面内容优化、技术SEO建议和持续优化支持。"
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://seo.wmou.com/#faq",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "网谋SEO主要提供哪些服务？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "网谋SEO专注企业网站SEO优化服务，主要包括网站SEO诊断、关键词研究与布局、页面内容优化、网站结构优化、技术SEO基础检查和持续优化建议。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "SEO优化多久能看到效果？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "SEO效果与网站基础、行业竞争、内容质量、关键词难度和执行情况有关。网谋SEO不承诺固定时间排名，而是通过持续、合规的优化提升网站搜索表现。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "是否保证关键词排名第一？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "不保证。搜索排名受搜索引擎算法、竞争环境、内容质量、外部信号和用户行为等多种因素影响。网谋SEO提供合规、持续、可执行的SEO优化服务。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "是否支持英文网站SEO优化？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "支持。对于英文网站和外贸独立站，可结合目标市场搜索习惯、英文关键词、产品页面内容和询盘转化路径进行SEO优化。"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="/" class="logo" aria-label="网谋SEO首页">
+                <span class="logo-mark">SEO</span>
+                <span>网谋SEO</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="打开菜单" onclick="toggleMenu()">☰</button>
+
+            <nav class="nav" id="siteNav" aria-label="主导航">
+                <a href="#services">SEO服务</a>
+                <a href="#content-seo">内容优化</a>
+                <a href="#process">服务流程</a>
+                <a href="#about">关于网谋SEO</a>
+                <a href="#faq">常见问题</a>
+                <a class="nav-cta" href="#contact">获取诊断</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="eyebrow">企业网站SEO优化服务</div>
+                    <h1>网谋SEO：专注企业网站SEO优化服务</h1>
+                    <p class="hero-text">
+                        网谋SEO由昆山开发区网谋信息咨询服务部运营，专注企业网站SEO优化服务。我们围绕网站收录、关键词布局、页面内容、网站结构、技术基础和搜索转化路径进行系统优化，帮助企业提升网站在搜索引擎中的可见度和自然流量表现。
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#contact">获取SEO诊断建议</a>
+                        <a class="btn btn-secondary" href="#services">查看SEO服务</a>
+                    </div>
+                </div>
+
+                <aside class="hero-card" aria-label="网谋SEO服务重点">
+                    <h2>我们重点解决的问题</h2>
+                    <ul class="check-list">
+                        <li>网站上线后自然搜索流量较少，页面收录和排名表现不稳定。</li>
+                        <li>页面标题、描述和正文内容缺少清晰的关键词布局。</li>
+                        <li>网站页面较多，但栏目、产品、文章之间结构不够清楚。</li>
+                        <li>页面内容过于简单，难以覆盖用户真实搜索需求。</li>
+                        <li>网站有内容更新，但缺少持续的SEO优化方向和执行规划。</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-title">
+                    <span>SEO Services</span>
+                    <h2>网谋SEO提供的核心服务</h2>
+                    <p>
+                        我们围绕网站基础、关键词、内容、结构和技术细节进行综合优化，帮助企业网站建立更稳定的自然搜索基础。
+                    </p>
+                </div>
+
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-icon">01</div>
+                        <h3>网站SEO诊断</h3>
+                        <p>分析网站收录、页面结构、标题描述、内容质量、内链布局、移动端体验和基础技术问题，判断当前影响搜索表现的主要因素。</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">02</div>
+                        <h3>关键词研究与布局</h3>
+                        <p>根据企业业务、目标客户和搜索习惯，整理核心关键词、长尾关键词、商业意图关键词和内容拓展词，并合理分配到不同页面。</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">03</div>
+                        <h3>页面内容优化</h3>
+                        <p>优化首页、服务页、产品页、文章页和FAQ内容，让页面主题更明确，内容表达更完整，关键词分布更自然。</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">04</div>
+                        <h3>技术SEO基础检查</h3>
+                        <p>检查robots.txt、sitemap.xml、页面状态码、死链、Canonical、图片ALT、移动端适配和页面加载体验等基础问题。</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">05</div>
+                        <h3>内链与页面结构优化</h3>
+                        <p>梳理首页、栏目页、产品页、文章页之间的页面关系，优化内部链接和内容层级，让重点页面更容易被搜索引擎抓取。</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">06</div>
+                        <h3>SEO持续优化建议</h3>
+                        <p>根据网站收录、关键词表现、页面质量和后续内容更新情况，持续调整SEO方向，帮助网站逐步积累自然搜索流量。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="content-seo">
+            <div class="container split">
+                <div class="section-title">
+                    <span>Content SEO</span>
+                    <h2>内容优化是企业网站SEO的核心基础</h2>
+                    <p>
+                        很多企业网站并不是缺少页面，而是页面内容没有准确表达业务重点，关键词覆盖不足，用户进入页面后也难以快速判断是否符合需求。网谋SEO会结合搜索意图和页面定位，对网站内容进行系统梳理。
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag">标题优化</span>
+                        <span class="tag">描述优化</span>
+                        <span class="tag">关键词布局</span>
+                        <span class="tag">产品页优化</span>
+                        <span class="tag">服务页优化</span>
+                        <span class="tag">FAQ内容优化</span>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3>内容优化重点</h3>
+                    <ul class="check-list">
+                        <li>明确每个页面的核心主题，避免多个页面内容重复或定位混乱。</li>
+                        <li>根据用户搜索习惯补充产品、服务、应用场景和常见问题内容。</li>
+                        <li>优化页面标题、描述、H标签和正文结构，提升页面相关性。</li>
+                        <li>让首页、栏目页、产品页和文章页形成清晰的内容层级。</li>
+                        <li>在保证内容真实的前提下，提升页面完整度、可读性和转化引导。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-title center">
+                    <span>Why Choose Us</span>
+                    <h2>为什么选择网谋SEO</h2>
+                    <p>
+                        SEO的价值不只是获得排名，更重要的是让精准用户能够找到网站，并进一步产生咨询、询盘或合作机会。
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="feature">
+                        <h3>专注SEO优化</h3>
+                        <p>网谋SEO聚焦企业网站SEO优化，从网站诊断、关键词布局、内容优化到技术基础检查，围绕自然搜索表现进行持续改进。</p>
+                    </article>
+
+                    <article class="feature">
+                        <h3>重视实际业务</h3>
+                        <p>结合企业产品、服务、目标客户和转化路径进行优化，而不是只停留在表面的关键词调整。</p>
+                    </article>
+
+                    <article class="feature">
+                        <h3>熟悉企业网站运营逻辑</h3>
+                        <p>针对内容不清楚、分类混乱、卖点表达弱、咨询入口不明显等问题，从网站运营角度进行综合优化。</p>
+                    </article>
+
+                    <article class="feature">
+                        <h3>不夸大承诺</h3>
+                        <p>不承诺不现实的排名结果，不采用违规优化方式，重视长期、稳定、合规的网站SEO基础建设。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="process">
+            <div class="container split">
+                <div class="section-title">
+                    <span>Process</span>
+                    <h2>服务流程清晰，方便企业持续执行</h2>
+                    <p>
+                        SEO不是一次性修改标题就能完成的工作，需要根据网站基础、行业竞争、内容质量和后续数据表现持续调整。
+                    </p>
+                </div>
+
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h3>网站基础诊断</h3>
+                            <p>检查网站SEO基础、页面结构、内容质量、收录情况和关键词表现，找出优先处理的问题。</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h3>制定优化方向</h3>
+                            <p>结合企业业务、网站类型和目标市场，确定关键词方向、页面优化顺序和内容建设重点。</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h3>页面与内容优化</h3>
+                            <p>调整首页、栏目页、服务页、产品页和文章页内容，让页面主题更清楚，关键词布局更自然。</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h3>技术与结构优化建议</h3>
+                            <p>针对影响抓取、收录、速度和体验的问题，提出具体调整建议，并配合网站实际情况逐步处理。</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-num">5</div>
+                        <div>
+                            <h3>持续跟踪与迭代</h3>
+                            <p>根据收录、关键词、流量和咨询反馈，持续优化内容策略和页面表现。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <div class="entity-box">
+                    <div>
+                        <h2>关于网谋SEO</h2>
+                        <p>
+                            网谋SEO由昆山开发区网谋信息咨询服务部运营，专注为企业网站提供SEO优化服务。我们以网站基础诊断、关键词布局、页面内容优化和技术SEO建议为主要服务方向，帮助企业逐步提升网站的自然搜索表现。
+                        </p>
+                    </div>
+
+                    <ul class="entity-list">
+                        <li><strong>品牌名称：</strong>网谋SEO</li>
+                        <li><strong>运营主体：</strong>昆山开发区网谋信息咨询服务部</li>
+                        <li><strong>成立日期：</strong>2022年8月15日</li>
+                        <li><strong>客服电话：</strong><a href="tel:051257828333">0512-57828333</a></li>
+                        <li><strong>电子邮箱：</strong><a href="mailto:kefu@wangmou.com">kefu@wangmou.com</a></li>
+                        <li><strong>服务方向：</strong>网站SEO优化、关键词布局、页面内容优化、技术SEO建议</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light">
+            <div class="container">
+                <div class="section-title center">
+                    <span>Suitable For</span>
+                    <h2>适合哪些企业网站</h2>
+                    <p>
+                        网谋SEO适合希望通过搜索引擎提升长期曝光、自然流量和咨询转化的企业。
+                    </p>
+                </div>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>企业官网</h3>
+                        <p>适合需要提升品牌搜索结果、服务介绍质量和咨询转化路径的企业网站。</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>B2B产品网站</h3>
+                        <p>适合产品分类多、页面内容薄弱、关键词覆盖不足的工业品或产品型网站。</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>外贸独立站</h3>
+                        <p>适合需要布局英文关键词、Google搜索曝光和海外询盘转化的独立站。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="section-title center">
+                    <span>FAQ</span>
+                    <h2>常见问题</h2>
+                    <p>以下是企业在进行网站SEO优化前经常关注的问题。</p>
+                </div>
+
+                <div class="faq">
+                    <details open>
+                        <summary>网谋SEO主要提供哪些服务？</summary>
+                        <p>
+                            网谋SEO专注企业网站SEO优化服务，主要包括网站SEO诊断、关键词研究与布局、页面内容优化、网站结构优化、技术SEO基础检查和持续优化建议。
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>SEO优化多久能看到效果？</summary>
+                        <p>
+                            SEO效果与网站基础、行业竞争、内容质量、关键词难度和执行情况有关。基础问题修复后可能较快看到收录和页面表现变化，但稳定流量和咨询通常需要持续优化。
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>是否保证关键词排名第一？</summary>
+                        <p>
+                            不保证。搜索排名受搜索引擎算法、竞争环境、内容质量、外部信号和用户行为等多种因素影响。网谋SEO提供的是合规、持续、可执行的SEO优化服务。
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>是否可以只优化一个页面？</summary>
+                        <p>
+                            可以。如果企业当前只需要优化首页、服务页、产品页或落地页，也可以先从单页面优化开始，再根据实际情况逐步扩展。
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>是否支持英文网站SEO优化？</summary>
+                        <p>
+                            支持。对于英文网站和外贸独立站，可以结合目标市场搜索习惯、英文关键词、产品页面内容和询盘转化路径进行SEO优化。
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>企业网站为什么需要持续做SEO？</summary>
+                        <p>
+                            搜索竞争、用户需求和网站内容都会不断变化。持续SEO优化可以帮助网站逐步完善内容结构、扩大关键词覆盖，并提升长期自然搜索流量的稳定性。
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="cta">
+                    <h2>获取网站SEO诊断建议</h2>
+                    <p>
+                        如果你的网站已经上线，但搜索流量、关键词排名或咨询效果不理想，可以先进行基础诊断，判断当前主要问题，并制定更适合执行的SEO优化方向。
+                    </p>
+
+                    <div class="contact-info">
+                        <p><strong>客服电话：</strong><a href="tel:051257828333">0512-57828333</a></p>
+                        <p><strong>电子邮箱：</strong><a href="mailto:kefu@wangmou.com">kefu@wangmou.com</a></p>
+                    </div>
+
+                    <a class="btn btn-secondary" href="mailto:kefu@wangmou.com">立即咨询SEO优化</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                © 2026 网谋SEO 版权所有｜运营主体：昆山开发区网谋信息咨询服务部
+            </div>
+            <div class="footer-links">
+                <a href="https://seo.wmou.com/">首页</a>
+                <a href="#services">SEO服务</a>
+                <a href="#faq">常见问题</a>
+                <a href="tel:051257828333">0512-57828333</a>
+                <a href="mailto:kefu@wangmou.com">kefu@wangmou.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById('siteNav');
+            nav.classList.toggle('active');
+        }
+
+        document.querySelectorAll('.nav a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                var nav = document.getElementById('siteNav');
+                nav.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
